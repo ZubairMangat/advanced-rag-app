@@ -50,7 +50,7 @@ def retrieve(query, top_k):
 def generate_response(query, context):
     try:
         response = client.chat.completions.create(
-            model="llama3-8b-8192",
+            model="openai/gpt-oss-20b",
             messages=[
                 {
                     "role": "user",
